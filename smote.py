@@ -22,7 +22,6 @@ def k_nearest_neighbors(samples, index, k):
 def Populate(N, i, nnarray, Sample, Synthetic, newindex):
     numattrs = Sample.shape[1]
     k = len(nnarray)
-
     while N != 0:
         nn = random.randint(0, k - 1)           
         diff = Sample[nnarray[nn]] - Sample[i]  
